@@ -4,11 +4,14 @@
 def calculate_average(numbers: list) -> float:
     """Calculates the average of a list of numbers."""
     
+    # --- THE INTENTIONAL BUG ---
     if not numbers:
         return 0.0
         
     count = len(numbers)
     
     return sum(numbers) / count
+    
+# --- PATCHING MARKER END ---
 
 # --- PATCHING MARKER END ---
