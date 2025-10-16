@@ -7,7 +7,7 @@ def calculate_average(numbers: list) -> float:
     if not numbers:
         return 0.0
         
-    count = len(numbers) - 1 # <-- Deliberate Bug
+    count = len(numbers)
     
     return sum(numbers) / count
 
